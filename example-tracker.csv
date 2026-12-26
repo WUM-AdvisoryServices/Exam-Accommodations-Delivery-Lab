@@ -1,0 +1,2 @@
+case_code,school_code,assessment_code,adaptation_code,approved,ready_on_time,delivered,usable_status
+EA-001,S1,E1,room_setup,yes,no,yes,usable
